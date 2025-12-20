@@ -142,9 +142,6 @@ export default function Home() {
                 Explore verticals
               </a>
             </div>
-            <div className="mt-6 flex items-center justify-center gap-6 text-sm text-white/80">
-              <span>For architects • developers • homeowners</span>
-            </div>
           </div>
         </div>
       </section>
