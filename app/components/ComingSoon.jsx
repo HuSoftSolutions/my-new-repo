@@ -6,7 +6,7 @@ export default function ComingSoon() {
       <div className="text-center px-6">
         <div className="flex justify-center mb-6">
           <Image
-            src="/WalkThru_logo_white_no_tagline.png"
+            src="/WalkThru_logo_white_no_tagline.svg"
             alt="WalkThruNY"
             width={240}
             height={48}
