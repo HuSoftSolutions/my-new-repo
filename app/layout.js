@@ -52,7 +52,6 @@ export default function RootLayout({ children }) {
                 <div className="flex items-center gap-3">
                   <div className="flex flex-col leading-none">
                     <Image src="/WalkThru_logo_white_no_tagline.svg" alt="WalkThruNY" className="h-18 w-auto select-none" width={660} height={200} priority />
-                    <span className="mt-0.5 text-sm font-semibold text-center uppercase tracking-[0.3em] text-[#0b3f73]">New York</span>
                   </div>
                   <div>
                     <p className="mt-1 text-[#1c4167]">Walk your floor plans at 1:1 scale before you build.</p>

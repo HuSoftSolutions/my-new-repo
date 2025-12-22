@@ -13,7 +13,6 @@ export default function Header() {
         <a href="/" className="flex items-center gap-3">
           <div className="flex flex-col items-center leading-none">
             <Image src="/WalkThru_logo_white_no_tagline.svg" alt="WalkThruNY" className="h-16 w-auto select-none" width={660} height={200} priority />
-            <span className="mt-1 text-xs font-semibold uppercase tracking-[0.3em] text-[#0b3f73]">New York</span>
           </div>
           <span className="sr-only">WalkThruNY</span>
         </a>

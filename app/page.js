@@ -342,7 +342,7 @@ export default function Home() {
                   href="#contact"
                   className="inline-flex items-center justify-center rounded-full bg-[#5bc8f7] text-[#0a2f4d] px-5 py-3 font-semibold shadow-[0_12px_32px_rgba(91,200,247,0.35)] hover:shadow-[0_12px_40px_rgba(91,200,247,0.45)] transition-all"
                 >
-                  Book a walkthrough
+                  Get started
                 </a>
                 <a
                   href="#verticals"
