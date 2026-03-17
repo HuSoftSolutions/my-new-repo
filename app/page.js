@@ -146,6 +146,50 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Media showcase */}
+      <section className="py-16 md:py-20 border-t border-[#d7e8f8] bg-gradient-to-b from-white via-[#eef5fb] to-[#f5f9ff] text-[#0a2f4d]">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)]">
+            <video
+              src="/Reel%232.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              controls
+              className="order-2 lg:order-1 w-full max-w-[360px] justify-self-center lg:justify-self-start overflow-hidden rounded-2xl bg-black shadow-[0_24px_58px_rgba(11,63,115,0.12)]"
+              aria-label="WalkThru walkthrough reel"
+            />
+
+            <div className="order-1 lg:order-2 flex flex-col gap-6">
+              <div className="flex flex-col gap-3">
+                <span className="inline-flex w-fit items-center rounded-full bg-[#e7f2fb] px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#0b3f73]">
+                  Experience WalkThru
+                </span>
+                <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight">
+                  See the space before it is built
+                </h2>
+                <p className="text-[#1c4167] text-base sm:text-lg leading-relaxed">
+                  Explore a real walkthrough reel and an on-site capture to understand how plans become confident, build-ready decisions.
+                </p>
+              </div>
+
+              <article className="overflow-hidden rounded-3xl border border-[#d7e8f8] bg-white shadow-[0_24px_58px_rgba(11,63,115,0.12)]">
+                <div className="relative aspect-[16/10] w-full">
+                  <Image
+                    src="/Img-20.jpg"
+                    alt="WalkThru projection setup in a large-format environment"
+                    fill
+                    className="object-cover"
+                    sizes="(min-width: 1024px) 60vw, 100vw"
+                  />
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Verticals */}
       <section
         id="verticals"
