@@ -4,6 +4,8 @@ import CalendlyEmbed from "./components/CalendlyEmbed";
 
 
 export default function Home() {
+  const walkthroughVideoSrc = process.env.NEXT_PUBLIC_REEL_VIDEO_URL || "/Reel%232.mp4";
+
   // Icons for How it works
   const IconClipboard = (props) => (
     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" strokeWidth="1.5" {...props}>
@@ -151,7 +153,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)]">
             <video
-              src="/Reel%232.mp4"
+              src={walkthroughVideoSrc}
               autoPlay
               loop
               muted
