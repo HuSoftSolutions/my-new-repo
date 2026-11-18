@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Script from "next/script";
 import CalendlyEmbed from "./components/CalendlyEmbed";
 
 
@@ -169,10 +170,10 @@ export default function Home() {
                   Experience WalkThru
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight">
-                  See the space before it is built
+                  See your space before it is built.
                 </h2>
                 <p className="text-[#1c4167] text-base sm:text-lg leading-relaxed">
-                  Explore a real walkthrough reel and an on-site capture to understand how plans become confident, build-ready decisions.
+                  Explore your plans make confident, build-ready decisions.
                 </p>
               </div>
 
@@ -210,20 +211,14 @@ export default function Home() {
               Where Vision Becomes Reality
             </h2>
             <p className="mt-4 text-[#1c4167] text-base sm:text-lg leading-relaxed">
-              WalkThru NY redefines how projects are planned, presented, and brought to life. Our full-scale projection environment transforms traditional blueprints and digital models into an immersive, walkable experience—giving clients, designers, and builders an unprecedented level of clarity before construction begins.
+              WalkThru redefines how projects are planned, presented, and brought to life. Our full-scale projection environment transforms traditional blueprints and digital models into an immersive, walkable experience—giving clients, designers, and builders an unprecedented level of clarity before construction begins.
             </p>
             <p className="mt-3 text-[#2c5478] text-base sm:text-lg leading-relaxed">
               Whether you&apos;re developing a commercial property, designing a home, or planning an event, WalkThru NY empowers you to make decisions with confidence, precision, and complete alignment across every stakeholder.
             </p>
           </div>
 
-          <div className="flex items-center justify-between gap-4 flex-wrap">
-            <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#0a2f4d]">Who We Work With</h3>
-            <div className="flex items-center gap-2 text-[#1c4167] text-sm">
-              <span className="inline-block h-2 w-2 rounded-full bg-[#5bc8f7]" />
-              Full-scale, immersive walkthroughs for every stage of development.
-            </div>
-          </div>
+          <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#0a2f4d]">Who We Work With</h3>
 
           <div className="grid gap-6 md:gap-8 md:grid-cols-2">
             {verticals.map((vertical) => (
@@ -290,6 +285,22 @@ export default function Home() {
               </svg>
             </a>
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="instagram-heading" className="py-16 border-t border-[#d7e8f8] bg-white">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 id="instagram-heading" className="mb-6 text-2xl sm:text-3xl font-semibold tracking-tight">
+            WalkThru on Instagram
+          </h2>
+          <iframe
+            src="https://snapwidget.com/embed/857f4fda-00d5-4859-9076-c1e696d427a8"
+            className="snapwidget-widget block w-full aspect-[930/519] border-0 overflow-hidden"
+            scrolling="no"
+            loading="lazy"
+            title="Posts from Instagram"
+          />
+          <Script src="https://snapwidget.com/js/snapwidget.js" />
         </div>
       </section>
 
